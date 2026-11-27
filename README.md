@@ -20,4 +20,4 @@ python src/main.py
 ## Tests
 python -m pytest -v
 ## Auteur
-Nom et prénom de l'étudiant.
+EL KABILI HAFSA.
